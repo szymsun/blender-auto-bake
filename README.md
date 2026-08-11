@@ -7,7 +7,7 @@
  - clone repo
 
 ```sh
-git clone 
+git clone https://github.com/szymsun/blender-auto-bake
 ```
 
  - Open preferences in Blender
